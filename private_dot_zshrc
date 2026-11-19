@@ -165,3 +165,9 @@ case ":$PATH:" in
   *) export PATH="$PNPM_HOME:$PATH" ;;
 esac
 # pnpm end
+. "/home/seanhammack/.deno/env"
+
+# Added by JetBrains Context CLI installer
+if [ -f "/home/seanhammack/.jbcontext/env" ]; then
+    . "/home/seanhammack/.jbcontext/env"
+fi

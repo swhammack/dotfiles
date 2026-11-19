@@ -20,7 +20,7 @@ layout {
                 pane {
                     cwd "kitchenos"
                     command "make"
-                    args "upkosbff"
+                    args "upbff"
                 }
                 pane {
                     cwd "kos_service"
