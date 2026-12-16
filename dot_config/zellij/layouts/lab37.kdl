@@ -1,0 +1,29 @@
+// zellij --layout layouts/lab37.kdl
+//
+// The runner on the left; the panes it opens appear beside it.
+layout {
+    default_tab_template {
+        pane size=1 borderless=true {
+            plugin location="zellij:tab-bar"
+        }
+        children
+        pane size=1 borderless=true {
+            plugin location="zellij:status-bar"
+        }
+    }
+    tab name="lab37" focus=true {
+        pane split_direction="vertical" {
+            pane size="40%" {
+                plugin location="file:~/.config/zellij/plugins/lab37-runner.wasm" {
+                    repo_root "~/workspace/lab37"
+                    // projects "kitchenos=cloud/kitchenos kos_service=cloud/kos_service"
+                    // launch_mode "tiled"            // tiled | floating | background
+                    // confirm "prod,staging,reset"   // ask before targets containing these words
+                    // hide "all installtools"
+                    // preset_backend "kitchenos:upkosservice kitchenos:upkosbff"
+                }
+            }
+            pane
+        }
+    }
+}
